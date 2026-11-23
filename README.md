@@ -10,10 +10,6 @@ Rhino publishes an architectural-shell IFC for Revit and Archicad. BIM sends geo
 
 Rhino installs as a single `.yak`.
 
-[▶ Documentation](./docs/README.md) · [▶ Releases](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync/releases) · [▶ GitHub](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync)
-
-Dialogs are in English; Traditional Chinese is the source of truth for this guide.
-
 ## Features
 
 - **Storey registration** — Draw a closed horizontal curve on each floor by hand, then register its name and FL (structural floor elevation)
@@ -24,12 +20,7 @@ Dialogs are in English; Traditional Chinese is the source of truth for this guid
 
 No camera, lights, or live link. Do not use inbound geometry for drawings or as a Tag source.
 
-## Requirements
-
-- **Rhino 8 and Rhino 9** (Windows). Both use the same package.
-- **Archicad** or **Revit** (3D BIM is required)
-
-Exchange is **IFC only**. Archicad: File → Open as a new file (do not Merge). Revit: Link IFC, then create Levels at the frame elevations and open Floor Plans.
+Full notes: [documentation](./docs/README.md).
 
 ## Quick start
 
@@ -43,6 +34,8 @@ Exchange is **IFC only**. Archicad: File → Open as a new file (do not Merge). 
 
 Commands: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Save the `.3dm` first (Inbound may use a blank new file). The folder that holds the `.3dm` is the work folder. Settings and IFC live next to it in `_LoopFlow_Config/loopflow_R2M/`.
 
+## Basic workflow
+
 A whole-building file and a partial-storey file in the same folder share one `config.json`. To inbound against the partial file, run `RMModels` on that file first so the correction value matches it.
 
 1. Draw storey frames and run `RMStorey`.
@@ -52,6 +45,25 @@ A whole-building file and a partial-storey file in the same folder share one `co
 5. In a blank Rhino file, run `RMInbound` (pick the working file’s `config.json`), save by hand, then attach that `.3dm` as a Worksession. Inbound height should match the Rhino model.
 
 Step-by-step: [overview](./docs/USER_GUIDE.md) and [commands](./docs/COMMANDS.md).
+
+## System requirements
+
+- **Rhino 8 and Rhino 9** (Windows). Both use the same package.
+- **Archicad** or **Revit** (3D BIM is required)
+
+Exchange is **IFC only**. Archicad: File → Open as a new file (do not Merge). Revit: Link IFC, then create Levels at the frame elevations and open Floor Plans.
+
+Dialogs are in English; Traditional Chinese is the source of truth for this guide.
+
+## Support
+
+- [Discussions](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync/discussions): ask questions and share your experience
+- [Issues](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync/issues): report bugs or suggest improvements
+- [Changelog](./CHANGELOG.md): review released changes
+
+LoopFlow is a solo project by an architect and interior designer. AI assists with code and documentation; workflow, design decisions, and production checks stay with the author.
+
+Response times vary with project workload.
 
 ## Related projects
 
