@@ -20,6 +20,7 @@ from loopflow_r2m.ifc_validate import ValidateError
 from loopflow_r2m.ifc_write import ExportMeta, ExportProduct, ExportStorey
 from loopflow_r2m.layers import layer_is_excluded
 from loopflow_r2m.logutil import append_log
+from loopflow_r2m.model_history import ModelKeepError
 from loopflow_r2m.names import PRODUCT_VERSION, DEFAULT_IFC_TYPE, ELEVATION_SHIFT_KEY
 from loopflow_r2m.paths import config_paths
 from loopflow_r2m.publish import publish_models
@@ -108,6 +109,12 @@ def run_rmmodels(doc):
         if paths:
             append_log(paths["log"], "ERROR", COMMAND, str(exc))
         _print("RMModels validation failed: " + str(exc))
+        return {"ok": False, "reason": str(exc)}
+    except ModelKeepError as exc:
+        paths = ctx["paths"]
+        if paths:
+            append_log(paths["log"], "ERROR", COMMAND, str(exc))
+        _print("RMModels publish failed: " + str(exc))
         return {"ok": False, "reason": str(exc)}
     except ConfigError as exc:
         _print("RMModels config error: " + str(exc))
@@ -323,8 +330,15 @@ def _run(doc, restore, ctx):
         building_name=config.get("building_name") or config.get("project_name") or "Building",
         product_version=PRODUCT_VERSION,
     )
+    last_export = config.get("last_export") if isinstance(config.get("last_export"), dict) else {}
     report = publish_models(
-        paths["pending"], paths["ifc"], meta, export_storeys, products
+        paths["pending"],
+        paths["ifc"],
+        meta,
+        export_storeys,
+        products,
+        history_log=paths["models_log"],
+        last_export_timestamp=last_export.get("timestamp"),
     )
 
     config["product_version"] = PRODUCT_VERSION
@@ -354,6 +368,8 @@ def _run(doc, restore, ctx):
         msg += "; skipped %s outside frames" % skipped_outside
     if skipped_below:
         msg += "; skipped %s below lowest storey" % skipped_below
+    if report.get("kept"):
+        msg += "; kept %s" % report["kept"]
     append_log(paths["log"], "INFO", COMMAND, msg)
     _print("RMModels: " + msg)
     report["ok"] = True

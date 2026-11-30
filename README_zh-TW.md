@@ -39,7 +39,7 @@ Rhino 端裝一份 `.yak`。
 同一資料夾的整棟與單層共用一份 `config.json`。要對單層做 Inbound，請先對單層跑過 `RMModels`，校正值才會是單層的。
 
 1. 畫各樓層高程框，跑 `RMStorey`。
-2. 跑 `RMModels`，寫出 `models/R2M.ifc`。整棟與單層要留兩份時，發布後立刻改名。
+2. 跑 `RMModels`，寫出 `models/R2M.ifc`。上一份會留成 `R2M_YYMMDD_HHMMSS.ifc`。整棟與單層要長期並存時，再把留下的時戳檔改成自己的名字。
 3. Archicad：**檔案 → 開啟**該 IFC 當新檔。Revit：**連結 IFC**，再自建同高 Level 並開 Floor Plan。
 4. 畫 3D 幾何（測試可用牆），內建匯出 **IFC4**，只出選取物件，座標不要另做偏移。
 5. Rhino 空白檔跑 `RMInbound`（選工作檔 `config.json`），手動另存，再掛進工作檔的 Worksession。回來的高度會對上 Rhino 模型。

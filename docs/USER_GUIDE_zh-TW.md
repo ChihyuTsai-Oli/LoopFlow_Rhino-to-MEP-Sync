@@ -22,11 +22,14 @@
 
 ```text
 _LoopFlow_Config/loopflow_R2M/
-  models/      ← R2M.ifc（產品預設檔名；整棟／單層請發布後立刻改名）
+  models/      ← R2M.ifc、上一份留下的 R2M_YYMMDD_HHMMSS.ifc
   inbound/     ← 建議把外參 .3dm 放這裡（程式不強制、也不代存）
   config.json  ← 含高度校正值 elevation_shift（最後一次 RMModels 寫入）
   r2m.log
+  r2m_models.log
 ```
+
+再次執行 `RMModels` 時，上一份 `R2M.ifc` 會改名留在同一層。Revit／Archicad 仍連結沒有時戳的 `R2M.ifc`。整棟與單層若要長期並存，可再把留下的時戳檔改成自己的名字。
 
 同一資料夾裡的整棟與單層**共用**這份 `config.json`。要對單層做 Inbound，請先對單層跑過 `RMModels`，校正值才會是單層的（整棟通常是 0）。
 

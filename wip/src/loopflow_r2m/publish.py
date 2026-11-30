@@ -17,10 +17,20 @@ def atomic_replace(pending_path, last_good_path):
     return last_good
 
 
-def publish_models(pending_path, last_good_path, meta, storeys, products):
-    """寫 pending、驗證、atomic。驗證失敗則不碰 last-good。"""
+def publish_models(
+    pending_path,
+    last_good_path,
+    meta,
+    storeys,
+    products,
+    history_log=None,
+    now=None,
+    last_export_timestamp=None,
+):
+    """寫 pending、驗證。舊檔先改名留下，再 atomic。驗證失敗不碰 last-good。"""
     from .ifc_validate import validate_models_ifc
     from .ifc_write import write_models_ifc
+    from .model_history import replace_keeping_previous
     from .vendor import ensure_vendor
 
     ensure_vendor()
@@ -28,5 +38,12 @@ def publish_models(pending_path, last_good_path, meta, storeys, products):
     pending.parent.mkdir(parents=True, exist_ok=True)
     write_models_ifc(str(pending), meta, storeys, products)
     report = validate_models_ifc(str(pending), len(products))
-    atomic_replace(pending, last_good_path)
+    backup = replace_keeping_previous(
+        pending,
+        last_good_path,
+        history_log=history_log,
+        now=now,
+        last_export_timestamp=last_export_timestamp,
+    )
+    report["kept"] = backup.name if backup is not None else ""
     return report

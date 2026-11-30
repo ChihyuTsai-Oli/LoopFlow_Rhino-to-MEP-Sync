@@ -39,7 +39,7 @@ Commands: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Save the `.3dm` first (
 A whole-building file and a partial-storey file in the same folder share one `config.json`. To inbound against the partial file, run `RMModels` on that file first so the correction value matches it.
 
 1. Draw storey frames and run `RMStorey`.
-2. Run `RMModels` to write `models/R2M.ifc`. If you need both a whole-building and a partial copy, rename immediately after publish.
+2. Run `RMModels` to write `models/R2M.ifc`. The previous file stays as `R2M_YYMMDD_HHMMSS.ifc`. Rename that stamped file if a whole-building copy and a partial copy both need to stay.
 3. Archicad: **File → Open** the IFC as a new file. Revit: **Link IFC**, then create matching Levels and Floor Plans.
 4. Draw 3D geometry (walls are fine for a test), export **IFC4** with the built-in exporter, selected objects only, no extra coordinate offset.
 5. In a blank Rhino file, run `RMInbound` (pick the working file’s `config.json`), save by hand, then attach that `.3dm` as a Worksession. Inbound height should match the Rhino model.

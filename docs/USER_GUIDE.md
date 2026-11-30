@@ -22,11 +22,14 @@ The folder that holds the saved `.3dm` is the work folder. LoopFlow creates:
 
 ```text
 _LoopFlow_Config/loopflow_R2M/
-  models/      ← R2M.ifc (default product name; rename immediately if you keep whole-building and partial copies)
+  models/      ← R2M.ifc, plus the previous file kept as R2M_YYMMDD_HHMMSS.ifc
   inbound/     ← suggested place for the reference .3dm (not enforced, not auto-saved)
   config.json  ← includes elevation_shift from the last RMModels run
   r2m.log
+  r2m_models.log
 ```
+
+Running `RMModels` again renames the previous `R2M.ifc` and leaves it in the same folder. Revit and Archicad still link the file without a stamp. Rename a stamped file yourself if a whole-building copy and a partial copy both need to stay.
 
 A whole-building file and a partial-storey file in the same folder **share** this `config.json`. To inbound against the partial file, run `RMModels` on that file first so the correction value matches it (whole-building is usually 0).
 

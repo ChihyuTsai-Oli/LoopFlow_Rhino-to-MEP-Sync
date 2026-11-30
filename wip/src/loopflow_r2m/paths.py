@@ -10,6 +10,7 @@ from .names import (
     CONFIG_PRODUCT,
     LOG_NAME,
     MODELS_IFC_NAME,
+    MODELS_LOG_NAME,
     PENDING_IFC_NAME,
 )
 
@@ -30,6 +31,7 @@ def config_paths(document_path):
         "root": root,
         "config": root / CONFIG_NAME,
         "log": root / LOG_NAME,
+        "models_log": root / MODELS_LOG_NAME,
         "models": models,
         "ifc": models / MODELS_IFC_NAME,
         "pending": models / PENDING_IFC_NAME,

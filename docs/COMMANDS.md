@@ -132,7 +132,7 @@ On publish:
 - Only objects **strictly inside** that storey’s frame export; touching the edge stops; same-layer objects outside skip; below the lowest storey skip.
 - Worksession references are not packed into the shell IFC.
 - If more than half the objects are still Proxy, the command line warns that Archicad may hide them.
-- The product filename is always `R2M.ifc`. Keep your own renamed copies if you need both a whole-building and a partial file.
+- The product filename is always `R2M.ifc`. Another export keeps the previous file as `R2M_YYMMDD_HHMMSS.ifc`. Rename that stamped file if a whole-building copy and a partial copy both need to stay.
 - IFC length unit is **centimetres**. Revit still often shows storey elevations in metres (755 cm as 8 m). That is Revit rounding, not a bad file.
 - Each successful publish writes the **height-correction value** into the same `config.json` (shared by whole-building and partial files; the last publish overwrites the previous one).
 
