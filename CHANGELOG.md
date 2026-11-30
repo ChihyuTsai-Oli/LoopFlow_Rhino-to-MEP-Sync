@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.3] - 2026-11-30
+
+`RMModels` keeps the previous `R2M.ifc` in the same folder as `R2M_YYMMDD_HHMMSS.ifc`. Revit and Archicad still link the file without a stamp. Do not overwrite `v1.1.2`. Quit Rhino completely after install.
+
 ## [1.1.0] - 2026-11-15
 
 Rhino 8 and Rhino 9 share one package. Rhino 9 loads the Python 3.13 IfcOpenShell wheel and a bundled numpy. The toolbar looks in the running Rhino's package folder first. Do not overwrite `v1.0.5`. Quit Rhino completely after install.

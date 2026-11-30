@@ -9,7 +9,11 @@ $RhinoCode = "C:\Program Files\Rhino 8\System\RhinoCode.exe"
 $Yak = "C:\Program Files\Rhino 8\System\Yak.exe"
 $ProductRui = Join-Path $Wip "docs\toolbar\LoopFlow_R2M.rui"
 $IconSrc = Join-Path $Wip "docs\toolbar\icon.png"
-$Version = "1.1.2"
+$ManifestPath = Join-Path $Here "manifest.yml"
+$ManifestText = Get-Content -LiteralPath $ManifestPath -Raw
+if ($ManifestText -notmatch '(?m)^version:\s*(\S+)') { throw "manifest.yml missing version" }
+$Version = $Matches[1].Trim()
+if ([string]::IsNullOrWhiteSpace($Version)) { throw "manifest.yml version is empty" }
 
 if (-not (Test-Path $RhinoCode)) { throw "RhinoCode.exe not found" }
 if (-not (Test-Path $Yak)) { throw "Yak.exe not found" }
