@@ -10,6 +10,8 @@ Rhino 發布建築殼 IFC 給 Revit 與 Archicad；BIM 端把幾何 IFC 送回 R
 
 Rhino 端裝一份 `.yak`。
 
+設計理念與應用情境：[ATLAS 介紹](https://chihyu-tsai.com/loopflow/r2m/)。
+
 ## 主要功能
 
 - **樓層登記** — 手動建立各層水平封閉曲線，登記名稱與 FL 結構面高程

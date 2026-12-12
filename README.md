@@ -10,6 +10,8 @@ Rhino publishes an architectural-shell IFC for Revit and Archicad. BIM sends geo
 
 Rhino installs as a single `.yak`.
 
+For the concept and use cases, see the [ATLAS introduction](https://chihyu-tsai.com/loopflow/r2m/).
+
 ## Features
 
 - **Storey registration** — Draw a closed horizontal curve on each floor by hand, then register its name and FL (structural floor elevation)
