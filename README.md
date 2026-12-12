@@ -14,8 +14,8 @@ Rhino installs as a single `.yak`.
 
 - **Storey registration** — Draw a closed horizontal curve on each floor by hand, then register its name and FL (structural floor elevation)
 - **Architectural shell** — Write the selected layers to one IFC, hung on those frames (length unit: centimetres)
-- **Height correction** — Heights in BIM follow FL. `RMInbound` shifts inbound geometry back onto the Rhino model’s Z, so it does not sit at the building-elevation numbers
-- **Pipe / wall reference** — BIM IFC becomes unlocked meshes. Save by hand, then attach as a Worksession to overlay against the model
+- **Height correction** — Align geometry returned from BIM with the Rhino model height
+- **Pipe / wall reference** — Bring BIM geometry back into Rhino as a Worksession reference for comparison
 - **Open / Health** — Config folder and last successful publish time
 
 No camera, lights, or live link. Do not use inbound geometry for drawings or as a Tag source.
