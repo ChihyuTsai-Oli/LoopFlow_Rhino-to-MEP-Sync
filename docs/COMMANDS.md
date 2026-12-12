@@ -9,7 +9,7 @@ Use the Rhino command line or LoopFlow R2M toolbar. BIM applications use their b
 | `RMOpen` | Open project settings, the IFC folder, and documentation. |
 | `RMStorey` | Select one horizontal, closed frame per storey and register its name and **FL structural level**. Draw frames beyond the outer walls. Choose WholeBuilding for a complete building or PartialStoreys for selected floors; include frames touched by spanning objects. |
 | `RMModels` | Save the .3dm, then select layers and IFC types to publish the architectural shell as `R2M.ifc`. Use `IfcCovering` for ceilings; the default type is `IfcPlate`. |
-| `RMInbound` | In an empty Rhino file, import the BIM IFC4 and correct its height using the original project''s settings. Save a .3dm yourself and attach it to the working file as a Worksession reference. |
+| `RMInbound` | In an empty Rhino file, import the BIM IFC4 and correct its height using the original project's settings. Save a .3dm yourself and attach it to the working file as a Worksession reference. |
 
 **FL** is the structural level, not the finished floor level **FFL**. Draw each frame at the matching Rhino model height and enter its building level as FL.
 
