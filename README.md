@@ -10,7 +10,7 @@ Rhino publishes an architectural-shell IFC for Revit and Archicad. BIM sends geo
 
 Rhino installs as a single `.yak`.
 
-For the concept and use cases, see the [ATLAS introduction](https://chihyu-tsai.com/loopflow/r2m/).
+[Explore the design concept and use cases on ATLAS](https://chihyu-tsai.com/loopflow/r2m/).
 
 ## Features
 

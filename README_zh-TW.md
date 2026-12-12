@@ -10,7 +10,7 @@ Rhino 發布建築殼 IFC 給 Revit 與 Archicad；BIM 端把幾何 IFC 送回 R
 
 Rhino 端裝一份 `.yak`。
 
-設計理念與應用情境：[ATLAS 介紹](https://chihyu-tsai.com/loopflow/r2m/)。
+[在ATLAS參閱設計理念與應用情境](https://chihyu-tsai.com/loopflow/r2m/)。
 
 ## 主要功能
 
