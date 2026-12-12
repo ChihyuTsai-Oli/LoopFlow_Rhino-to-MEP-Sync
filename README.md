@@ -24,27 +24,9 @@ Full notes: [documentation](./docs/README.md).
 
 ## Quick start
 
-### Installation
+Install **loopflow Rhino to MEP Sync** through `PackageManager` in Rhino 8 or 9, then restart Rhino. Use the **LoopFlow R2M** toolbar; the BIM side uses the built-in IFC tools in Archicad or Revit.
 
-1. Open Rhino 8 or Rhino 9 and run `PackageManager`.
-2. Search for **`loopflow Rhino to MEP Sync`** and install.
-3. Or download `loopflow-rhino-to-mep-sync-1.1.3-rh8_0-win.yak` from [Releases](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync/releases) and install from file.
-4. **Quit Rhino completely and reopen it.**
-5. Use the **LoopFlow R2M** toolbar. Hover names are **R2M Open**, **R2M Storey**, **R2M Models**, and **R2M Inbound**. If it does not appear: **Tools → Options → Plug-ins**, enable **LoopFlow R2M**. If it still does not show, type `RMOpen` once.
-
-Commands: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Save the `.3dm` first (Inbound may use a blank new file). The folder that holds the `.3dm` is the work folder. Settings and IFC live next to it in `_LoopFlow_Config/loopflow_R2M/`.
-
-## Basic workflow
-
-A whole-building file and a partial-storey file in the same folder share one `config.json`. To inbound against the partial file, run `RMModels` on that file first so the correction value matches it.
-
-1. Draw storey frames and run `RMStorey`.
-2. Run `RMModels` to write `models/R2M.ifc`. The previous file stays as `R2M_YYMMDD_HHMMSS.ifc`. Rename that stamped file if a whole-building copy and a partial copy both need to stay.
-3. Archicad: **File → Open** the IFC as a new file. Revit: **Link IFC**, then create matching Levels and Floor Plans.
-4. Draw 3D geometry (walls are fine for a test), export **IFC4** with the built-in exporter, selected objects only, no extra coordinate offset.
-5. In a blank Rhino file, run `RMInbound` (pick the working file’s `config.json`), save by hand, then attach that `.3dm` as a Worksession. Inbound height should match the Rhino model.
-
-Step-by-step: [overview](./docs/USER_GUIDE.md) and [commands](./docs/COMMANDS.md).
+[Overview](./docs/USER_GUIDE.md) · [Commands](./docs/COMMANDS.md)
 
 ## System requirements
 

@@ -24,27 +24,9 @@ Rhino 端裝一份 `.yak`。
 
 ## 快速開始
 
-### 安裝
+在 Rhino 8／9 的 `PackageManager` 安裝 **loopflow Rhino to MEP Sync**，重新開啟 Rhino。使用 **LoopFlow R2M** 工具列；BIM 端使用 Archicad 或 Revit 內建的 IFC 功能。
 
-1. 開啟 Rhino 8 或 Rhino 9，命令列執行 `PackageManager`
-2. 搜尋畫面名 **`loopflow Rhino to MEP Sync`** 並安裝
-3. 或從 [Releases](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-MEP-Sync/releases) 下載 `loopflow-rhino-to-mep-sync-1.1.3-rh8_0-win.yak`，在 Package Manager 選擇從檔案安裝
-4. **完全關掉 Rhino 再開**
-5. 使用工具列 **LoopFlow R2M**。懸停名稱是 **R2M Open**、**R2M Storey**、**R2M Models**、**R2M Inbound**。若沒出現：**Tools → Options → Plug-ins**，勾選 **LoopFlow R2M**。仍沒有就打一次 `RMOpen`
-
-指令名：`RMOpen`、`RMStorey`、`RMModels`、`RMInbound`。開始前先把 `.3dm` 存檔（Inbound 可用空白新檔）。`.3dm` 所在資料夾就是作業資料夾；設定與 IFC 在同層 `_LoopFlow_Config/loopflow_R2M/`。
-
-## 基本工作流程
-
-同一資料夾的整棟與單層共用一份 `config.json`。要對單層做 Inbound，請先對單層跑過 `RMModels`，校正值才會是單層的。
-
-1. 畫各樓層高程框，跑 `RMStorey`。
-2. 跑 `RMModels`，寫出 `models/R2M.ifc`。上一份會留成 `R2M_YYMMDD_HHMMSS.ifc`。整棟與單層要長期並存時，再把留下的時戳檔改成自己的名字。
-3. Archicad：**檔案 → 開啟**該 IFC 當新檔。Revit：**連結 IFC**，再自建同高 Level 並開 Floor Plan。
-4. 畫 3D 幾何（測試可用牆），內建匯出 **IFC4**，只出選取物件，座標不要另做偏移。
-5. Rhino 空白檔跑 `RMInbound`（選工作檔 `config.json`），手動另存，再掛進工作檔的 Worksession。回來的高度會對上 Rhino 模型。
-
-逐步見 [使用說明總覽](./docs/USER_GUIDE_zh-TW.md) 與 [指令逐項說明](./docs/COMMANDS_zh-TW.md)。
+[使用說明總覽](./docs/USER_GUIDE_zh-TW.md) · [指令說明](./docs/COMMANDS_zh-TW.md)
 
 ## 系統需求
 

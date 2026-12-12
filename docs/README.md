@@ -9,7 +9,6 @@ Command names: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Install from Packa
 | One-minute overview | [Open](./USER_GUIDE.md) |
 | Rhino / BIM commands | [Open](./COMMANDS.md) |
 
-The six Traditional Chinese files that used to sit in this folder (`實作總覽.md` and the rest) are **implementation specs** in `wip/docs/`, not this user guide.
 
 ---
 
@@ -23,5 +22,3 @@ The six Traditional Chinese files that used to sit in this folder (`實作總覽
 |---|---|
 | 一分鐘總覽 | [開啟](./USER_GUIDE_zh-TW.md) |
 | Rhino／BIM 指令 | [開啟](./COMMANDS_zh-TW.md) |
-
-實作規格在 `wip/docs/`（`實作總覽.md` 等），不是這份使用說明。
