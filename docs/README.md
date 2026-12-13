@@ -1,4 +1,4 @@
-# LoopFlow R2M Documentation
+# LoopFlow R2M Navigation
 
 Command names: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Install from Package Manager (see the [homepage](../README.md)).
 
@@ -12,7 +12,7 @@ Command names: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Install from Packa
 
 ---
 
-# LoopFlow R2M 使用說明
+# LoopFlow R2M 導覽
 
 指令名：`RMOpen`、`RMStorey`、`RMModels`、`RMInbound`。安裝見 [專案主頁](../README_zh-TW.md)。
 
@@ -25,6 +25,6 @@ Command names: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Install from Packa
 
 ---
 
-English: Documentation · [Overview](./USER_GUIDE.md) · [Commands](./COMMANDS.md)
+English: LoopFlow R2M Navigation · [Overview](./USER_GUIDE.md) · [Commands](./COMMANDS.md)
 
-繁體中文：使用說明 · [使用說明總覽](./USER_GUIDE_zh-TW.md) · [指令說明](./COMMANDS_zh-TW.md)
+繁體中文：LoopFlow R2M 導覽 · [使用說明總覽](./USER_GUIDE_zh-TW.md) · [指令說明](./COMMANDS_zh-TW.md)

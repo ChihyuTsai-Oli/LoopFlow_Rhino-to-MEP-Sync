@@ -12,4 +12,4 @@ R2M 讓 Rhino 把建築殼交給 Archicad 或 Revit，再把 BIM 幾何帶回 Rh
 
 ---
 
-[使用說明](./README.md) · 使用說明總覽 · [指令說明](./COMMANDS_zh-TW.md)
+[LoopFlow R2M 導覽](./README.md) · 使用說明總覽 · [指令說明](./COMMANDS_zh-TW.md)

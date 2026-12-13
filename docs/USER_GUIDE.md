@@ -12,4 +12,4 @@ Use the reference for coordination and snapping, not as a drawing or Tag source.
 
 ---
 
-[Documentation](./README.md) · Overview · [Commands](./COMMANDS.md)
+[LoopFlow R2M Navigation](./README.md) · Overview · [Commands](./COMMANDS.md)

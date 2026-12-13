@@ -24,4 +24,4 @@ Rhino 指令可從命令列或 LoopFlow R2M 工具列執行。BIM 端使用軟�
 
 ---
 
-[使用說明](./README.md) · [使用說明總覽](./USER_GUIDE_zh-TW.md) · 指令說明
+[LoopFlow R2M 導覽](./README.md) · [使用說明總覽](./USER_GUIDE_zh-TW.md) · 指令說明

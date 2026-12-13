@@ -22,7 +22,7 @@ Rhino 端裝一份 `.yak`。
 
 沒有相機、燈光、即時連線。不要把外參幾何拿去出圖或當 Tag 來源。
 
-完整說明見 [使用說明](./docs/README.md)。
+完整說明見 [LoopFlow R2M 導覽](./docs/README.md)。
 
 ## 快速開始
 
