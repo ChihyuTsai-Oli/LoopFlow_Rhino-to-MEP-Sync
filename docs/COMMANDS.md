@@ -21,3 +21,7 @@ Use the Rhino command line or LoopFlow R2M toolbar. BIM applications use their b
 | Revit | Link `R2M.ifc` and create matching Levels and Floor Plans. | Export selected 3D objects as IFC4. |
 
 Do not add a coordinate offset on export. Use inbound geometry for coordination and snapping, not as a drawing or Tag source. Before importing a partial-storey IFC, run `RMModels` for that same partial set, then run `RMInbound`.
+
+---
+
+[Documentation index](./README.md) · [Overview](./USER_GUIDE.md) · Commands

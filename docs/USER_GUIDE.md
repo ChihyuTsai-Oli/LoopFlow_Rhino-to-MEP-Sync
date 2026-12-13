@@ -9,3 +9,7 @@ R2M sends an architectural shell from Rhino to Archicad or Revit, then brings BI
 5. Run `RMInbound` in an empty Rhino file. Select the BIM IFC and the original project's settings. Save a .3dm yourself and attach it to the working file as a Worksession reference.
 
 Use the reference for coordination and snapping, not as a drawing or Tag source. If a project contains whole-building and partial-storey exports, run `RMModels` for the partial set before importing its IFC so the height correction matches.
+
+---
+
+[Documentation index](./README.md) · Overview · [Commands](./COMMANDS.md)

@@ -22,3 +22,9 @@ Command names: `RMOpen`, `RMStorey`, `RMModels`, `RMInbound`. Install from Packa
 |---|---|
 | 一分鐘總覽 | [開啟](./USER_GUIDE_zh-TW.md) |
 | Rhino／BIM 指令 | [開啟](./COMMANDS_zh-TW.md) |
+
+---
+
+English: Documentation index · [Overview](./USER_GUIDE.md) · [Commands](./COMMANDS.md)
+
+繁體中文：使用說明入口 · [使用總覽](./USER_GUIDE_zh-TW.md) · [指令說明](./COMMANDS_zh-TW.md)

@@ -9,3 +9,7 @@ R2M 讓 Rhino 把建築殼交給 Archicad 或 Revit，再把 BIM 幾何帶回 Rh
 5. 在 Rhino 空白檔執行 `RMInbound`，選 BIM IFC 及原專案設定。自行儲存為 .3dm，再掛到工作檔的 Worksession。
 
 外參供對圖與抓點；不要用作出圖或 Tag 來源。若同一專案同時做整棟與單層，匯入單層 IFC 前，先對單層執行 `RMModels`，讓高度校正與該層一致。
+
+---
+
+[使用說明入口](./README.md) · 使用總覽 · [指令說明](./COMMANDS_zh-TW.md)
