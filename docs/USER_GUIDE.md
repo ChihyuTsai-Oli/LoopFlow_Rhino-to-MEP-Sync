@@ -1,6 +1,6 @@
-# LoopFlow R2M overview
+# LoopFlow R2M Overview
 
-R2M sends an architectural shell from Rhino to Archicad or Revit, then brings BIM geometry back as a Rhino Worksession reference. Make design changes in Rhino. See the [homepage](../README.md) for installation and the [command guide](./COMMANDS.md) for controls.
+R2M sends an architectural shell from Rhino to Archicad or Revit, then brings BIM geometry back as a Rhino Worksession reference. Make design changes in Rhino. See the [homepage](../README.md) for installation and [Commands](./COMMANDS.md) for controls.
 
 1. Draw one horizontal, closed frame for each storey in Rhino. Use `RMStorey` to register its name and **FL structural level**.
 2. Save the .3dm, then use `RMModels` to publish selected layers as an architectural IFC.
@@ -12,4 +12,4 @@ Use the reference for coordination and snapping, not as a drawing or Tag source.
 
 ---
 
-[Documentation index](./README.md) · Overview · [Commands](./COMMANDS.md)
+[Documentation](./README.md) · Overview · [Commands](./COMMANDS.md)

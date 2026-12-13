@@ -1,4 +1,4 @@
-# LoopFlow R2M commands
+# LoopFlow R2M Commands
 
 [Overview](./USER_GUIDE.md) · [Installation](../README.md)
 
@@ -24,4 +24,4 @@ Do not add a coordinate offset on export. Use inbound geometry for coordination 
 
 ---
 
-[Documentation index](./README.md) · [Overview](./USER_GUIDE.md) · Commands
+[Documentation](./README.md) · [Overview](./USER_GUIDE.md) · Commands

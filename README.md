@@ -22,7 +22,7 @@ Rhino installs as a single `.yak`.
 
 No camera, lights, or live link. Do not use inbound geometry for drawings or as a Tag source.
 
-Full notes: [documentation](./docs/README.md).
+Full notes: [Documentation](./docs/README.md).
 
 ## Quick start
 

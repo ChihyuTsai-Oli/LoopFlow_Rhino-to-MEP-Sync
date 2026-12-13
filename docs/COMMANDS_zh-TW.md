@@ -1,6 +1,6 @@
 # LoopFlow R2M 指令說明
 
-[使用總覽](./USER_GUIDE_zh-TW.md) · [安裝](../README_zh-TW.md)
+[使用說明總覽](./USER_GUIDE_zh-TW.md) · [安裝](../README_zh-TW.md)
 
 Rhino 指令可從命令列或 LoopFlow R2M 工具列執行。BIM 端使用軟體內建 IFC 功能，不需安裝 LoopFlow。
 
@@ -24,4 +24,4 @@ Rhino 指令可從命令列或 LoopFlow R2M 工具列執行。BIM 端使用軟�
 
 ---
 
-[使用說明入口](./README.md) · [使用總覽](./USER_GUIDE_zh-TW.md) · 指令說明
+[使用說明](./README.md) · [使用說明總覽](./USER_GUIDE_zh-TW.md) · 指令說明
